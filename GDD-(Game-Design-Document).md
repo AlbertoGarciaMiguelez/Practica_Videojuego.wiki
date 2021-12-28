@@ -1,5 +1,5 @@
-## 1. FICHA TÉCNICA PROVISIONAL ## 
---------
+# 1. FICHA TÉCNICA PROVISIONAL # 
+
 
 * Nombre del juego: My First Party
 * Motor gráfico: Unity 2020.3.18f1 (64-bit).
