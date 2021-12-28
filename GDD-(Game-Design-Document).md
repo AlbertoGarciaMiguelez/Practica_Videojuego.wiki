@@ -1,4 +1,4 @@
-FICHA TÉCNICA PROVISIONAL
+1. FICHA TÉCNICA PROVISIONAL
 --------
 
 * Nombre del juego: My First Party
