@@ -1,6 +1,5 @@
 # 1. FICHA TÉCNICA PROVISIONAL # 
 
-
 * Nombre del juego: My First Party
 * Motor gráfico: Unity 2020.3.18f1 (64-bit).
 * Género: shooter, survival.
@@ -8,3 +7,45 @@
 * Estilo gráfico: 2D.
 * Ambientación: actualidad.
 * Sinopsis: Joven de 16 años se cuela en una discoteca, al pasar el tiempo se da cuenta de que el ambiente ha cambiado y empiezan a perseguirlo. ¿La razón?, juega y descúbrela.
+* Público: 
+
+
+# 2. DISEÑO DEL VIDEOJUEGO # 
+## VISIÓN GENERAL DEL JUEGO ## 
+
+
+## INTERFACES ##
+
+
+## REGLAS BÁSICAS ## 
+
+
+## MECÁNICAS BÁSICAS ## 
+
+* ### Cámara ### 
+* ### Controles ### 
+* ### Guardar/Cargar ###
+* ### Puntuación ### 
+ 
+
+## PERSONAJES ## 
+* ### Personaje principal ### 
+* ### Enemigos ### 
+
+
+## SISTEMA DE COMBATE ## 
+
+
+## NIVELES ## 
+
+
+## OBJETOS ## 
+
+
+# 3. MÁRKETING # 
+
+
+# 4. RESUMEN DEL ARGUMENTO Y TRASFONDO # 
+
+
+
