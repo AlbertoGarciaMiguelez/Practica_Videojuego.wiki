@@ -1,5 +1,3 @@
-# GDD (Game Design Document) # 
-
 FICHA TÉCNICA PROVISIONAL
 --------
 
