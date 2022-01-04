@@ -34,6 +34,9 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 > Disparar
 
 * ### Guardar/Cargar ###
+
+* ### Pausar el juego ###
+
 * ### Puntuación ### 
  
 
