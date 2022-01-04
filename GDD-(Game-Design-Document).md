@@ -12,7 +12,7 @@
 
 # 2. DISEÑO DEL VIDEOJUEGO # 
 ## VISIÓN GENERAL DEL JUEGO ## 
-My First Party es un videojuego shooter, survival en el que controlaremos a un joven de 16 años , el cual se ha colado en una discoteca, cuando lo descubren empiezan a perseguirlo. 
+My First Party es un videojuego shooter, survival en el que controlaremos a un joven de 16 años , el cual se ha colado en una discoteca, cuando lo descubren empiezan a perseguirlo. ¿La razón? El covid ha mutado con la mezcla de alcohol y su efecto es perseguir a aquellos con mayor producción de feromonas (principalmente jóvenes).
 
 
 ## INTERFACES ##
@@ -51,7 +51,7 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 >>  Objetos
 
 * ### Enemigos ### 
-
+> Los enemigos son débiles cuando suena la música.
 
 ## SISTEMA DE COMBATE ## 
 
