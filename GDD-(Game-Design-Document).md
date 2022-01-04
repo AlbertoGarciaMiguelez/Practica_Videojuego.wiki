@@ -7,7 +7,7 @@
 * Estilo gráfico: 2D.
 * Ambientación: actualidad.
 * Sinopsis: Joven de 16 años se cuela en una discoteca, al pasar el tiempo se da cuenta de que el ambiente ha cambiado y empiezan a perseguirlo. ¿La razón?, juega y descúbrela.
-* Público: 
+* Público: +16
 
 
 # 2. DISEÑO DEL VIDEOJUEGO # 
@@ -20,17 +20,33 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 
 ## REGLAS BÁSICAS ## 
 
+* ### Condiciones de victoria y derrota ### 
+> Para ganar en el videojuego tendrás que
 
 ## MECÁNICAS BÁSICAS ## 
 
 * ### Cámara ### 
+> Vista cenital 2D
+
 * ### Controles ### 
+> Moverse
+***
+> Disparar
+
 * ### Guardar/Cargar ###
 * ### Puntuación ### 
  
 
 ## PERSONAJES ## 
 * ### Personaje principal ### 
+>>  Nombre del Personaje
+***
+
+>>  Armas
+***
+
+>>  Objetos
+
 * ### Enemigos ### 
 
 
@@ -40,13 +56,12 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 ## NIVELES ## 
 
 
-## OBJETOS ## 
+
 
 
 # 3. MÁRKETING # 
 
 
 # 4. RESUMEN DEL ARGUMENTO Y TRASFONDO # 
-
 
 
