@@ -9,8 +9,11 @@
 * Sinopsis: Joven de 16 años se cuela en una discoteca, al pasar el tiempo se da cuenta de que el ambiente ha cambiado y empiezan a perseguirlo. ¿La razón?, juega y descúbrela.
 * Público: +16
 
+# 2. INFLUENCIAS PARA LA ELABORACIÓN DEL VIDEOJUEGO # 
+## PAC-MAN
 
-# 2. DISEÑO DEL VIDEOJUEGO # 
+
+# 3. DISEÑO DEL VIDEOJUEGO # 
 ## VISIÓN GENERAL DEL JUEGO ## 
 My First Party es un videojuego shooter, survival en el que controlaremos a un joven de 16 años , el cual se ha colado en una discoteca, cuando lo descubren empiezan a perseguirlo. ¿La razón? El covid ha mutado con la mezcla de alcohol y su efecto es perseguir a aquellos con mayor producción de feromonas (principalmente jóvenes).
 
@@ -21,7 +24,7 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 ## REGLAS BÁSICAS ## 
 
 * ### Condiciones de victoria y derrota ### 
-> Para ganar en el videojuego tendrás que
+> Para ganar en el videojuego tendrás que sobrevivir a una serie de oleadas de enemigos.
 
 ## MECÁNICAS BÁSICAS ## 
 
@@ -29,31 +32,34 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 > Vista cenital 2D
 
 * ### Controles ### 
-> Moverse
+> Movimiento: ASWD, rotación del personaje con el ratón
 ***
-> Disparar
 
-* ### Guardar/Cargar ###
+> Disparar: Botón izquierdo del ratón
 
 * ### Pausar el juego ###
 
 * ### Puntuación ### 
+
+* ### Teletransporte ### 
+> El nivel tendrá dos puntos de teletransporte en los baños.
  
 
 ## PERSONAJES ## 
 * ### Personaje principal ### 
->>  Nombre del Personaje
-***
+>>  Nombre del Personaje: Ha-neul (Juan para los amigos)
 
->>  Armas
-***
+>>  Armas: Principalmente botellas
 
->>  Objetos
+
 
 * ### Enemigos ### 
 > Los enemigos son débiles cuando suena la música.
 
 ## SISTEMA DE COMBATE ## 
+
+* ### Mecánicas básicas de combate ### 
+> Atacar:
 
 
 ## NIVELES ## 
@@ -62,9 +68,11 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 
 
 
-# 3. MÁRKETING # 
 
 
-# 4. RESUMEN DEL ARGUMENTO Y TRASFONDO # 
+# 4. MÁRKETING # 
 
+
+# 5. RESUMEN DEL ARGUMENTO Y TRASFONDO # 
+>Joven de 16 años se cuela en una discoteca, al pasar el tiempo se da cuenta de que el ambiente ha cambiado y empiezan a perseguirlo. ¿La razón? Todos se han contagiado de una inédita variante del COVID-19 llamada Ferocrón, cuyos síntomas son parecidas a la de la rabia o un zombie, con la ligera diferencia de perseguir a aquellas personas que más feromonas producen. El protagonista deberá sobrevivir hasta la llegada de las nuevas vacunas.
 
