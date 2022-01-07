@@ -12,6 +12,10 @@
 # 2. INFLUENCIAS PARA LA ELABORACIÓN DEL VIDEOJUEGO # 
 ## PAC-MAN ## 
 
+<img src="https://cdn02.nintendo-europe.com/media/images/10_share_images/games_15/nes_5/H2x1_NES_PacMan.jpg" alt="Pacman" width="500px">
+
+## HOTLINE MIAMI ## 
+<img src="http://www.topofarmer.com/wp-content/uploads/2013/06/HLM2-Screen-5.jpg" alt="Pacman" width="500px">
 
 # 3. DISEÑO DEL VIDEOJUEGO # 
 ## VISIÓN GENERAL DEL JUEGO ## 
