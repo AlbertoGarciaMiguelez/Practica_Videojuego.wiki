@@ -10,12 +10,29 @@
 * Público: +16
 
 # 2. INFLUENCIAS PARA LA ELABORACIÓN DEL VIDEOJUEGO # 
-## PAC-MAN ## 
-
-<img src="https://cdn02.nintendo-europe.com/media/images/10_share_images/games_15/nes_5/H2x1_NES_PacMan.jpg" alt="Pacman" width="500px">
-
 ## HOTLINE MIAMI ## 
-<img src="http://www.topofarmer.com/wp-content/uploads/2013/06/HLM2-Screen-5.jpg" alt="Pacman" width="500px">
+<img src="http://www.topofarmer.com/wp-content/uploads/2013/06/HLM2-Screen-5.jpg" alt="Hotline" width="500px">
+<img src="https://i2.wp.com/www.pcmrace.com/wp-content/uploads/2016/06/Hotline-Miami-2-Level-Editor-7.jpg?ssl=1" alt="Hotline" width="474">
+
+Hotline Miami es un videojuego de acción desarrollado en forma independiente por Dennaton Games, un equipo compuesto por Jonatan Söderström y Dennis Wedin, quienes previamente colaboraron en Keyboard Drumset Fucking Werewolf. El juego fue publicado por Devolver Digital y fue lanzado el 23 de octubre de 2012 en Windows.
+
+El juego se caracteriza por poseer una fuerte ambientación ochentera pudiéndose notar en la moda con la que visten los personajes, el modelo de los vehículos y la decoración de ciertos lugares en los que se ubica el protagonista en cada nivel.
+
+Difícilmente el episodio a jugar puede ser completado sin que el escenario sea una sangrienta mutilación de los enemigos, ya que es necesario acabar con todos para proseguir a una siguiente etapa
+
+
+
+## PAC-MAN ## 
+<img src="https://cdn02.nintendo-europe.com/media/images/10_share_images/games_15/nes_5/H2x1_NES_PacMan.jpg" alt="Pacman" width="500px">
+<img src="https://los40es00.epimg.net/los40/imagenes/2020/05/25/videojuegos/1590396623_331340_1590396707_noticia_normal.jpg" alt="Pacman" width="444px">
+
+
+Pac-Man es un videojuego arcade creado por el diseñador de videojuegos Toru Iwatani de la empresa Namco, y distribuido por Midway Games al mercado estadounidense a principios de los años 1980. Desde que Pac-Man fue lanzado el 22 de mayo de 1980, ​ fue un éxito.
+
+El protagonista del videojuego Pac-Man es un círculo amarillo al que le falta un sector, por lo que parece tener boca. Aparece en laberintos donde debe comer puntos pequeños, puntos mayores y otros premios con forma de frutas y otros objetos. El objetivo del personaje es comer todos los puntos de la pantalla, momento en el que se pasa al siguiente nivel o pantalla. Sin embargo, cuatro fantasmas recorren el laberinto para intentar capturar a Pac-Man.
+
+Hay un "pasillo" a los costados del laberinto que permiten a Pac- Man o sus enemigos transportarse al costado opuesto (sale por la derecha y reingresa por la izquierda, o viceversa). Cuatro puntos más grandes de lo normal situados cerca de las esquinas del laberinto que proporcionan a Pac-Man, durante un tiempo limitado, la habilidad de comerse él a los fantasmas.
+
 
 # 3. DISEÑO DEL VIDEOJUEGO # 
 ## VISIÓN GENERAL DEL JUEGO ## 
@@ -73,10 +90,6 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 
 
 
-
-# 4. MÁRKETING # 
-
-
-# 5. RESUMEN DEL ARGUMENTO Y TRASFONDO # 
+# 4. RESUMEN DEL ARGUMENTO Y TRASFONDO # 
 >Joven de 16 años se cuela en una discoteca, al pasar el tiempo se da cuenta de que el ambiente ha cambiado y empiezan a perseguirlo. ¿La razón? Todos se han contagiado de una inédita variante del COVID-19 llamada Ferocrón, cuyos síntomas son parecidas a la de la rabia o un zombie, con la ligera diferencia de perseguir a aquellas personas que más feromonas producen. El protagonista deberá sobrevivir hasta la llegada de las nuevas vacunas.
 
