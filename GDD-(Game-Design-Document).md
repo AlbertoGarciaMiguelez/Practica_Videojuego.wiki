@@ -40,7 +40,7 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 
 
 ## INTERFACES ##
-
+* ### Menú ### 
 
 ## REGLAS BÁSICAS ## 
 
@@ -54,7 +54,7 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 
 * ### Controles ### 
 > Movimiento: ASWD, rotación del personaje con el ratón
-***
+
 
 > Disparar: Botón izquierdo del ratón
 
@@ -63,7 +63,7 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 * ### Puntuación ### 
 
 * ### Teletransporte ### 
-> El nivel tendrá dos puntos de teletransporte en los baños.
+> El nivel tendrá dos puntos de teletransporte en los baños (influencia de Pac-Man).
  
 
 ## PERSONAJES ## 
