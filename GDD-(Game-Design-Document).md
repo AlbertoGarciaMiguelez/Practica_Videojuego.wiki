@@ -1,4 +1,4 @@
-# 1. FICHA TÉCNICA PROVISIONAL # 
+# 1. FICHA TÉCNICA # 
 
 * Nombre del juego: My First Party
 * Motor gráfico: Unity 2020.3.18f1 (64-bit).
@@ -42,6 +42,12 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 ## INTERFACES ##
 * ### Menú ### 
 
+> <img src="https://github.com/AlbertoGarciaMiguelez/Practica_Videojuego/blob/Codigo_MecanicasPersonaje/Im%C3%A1genes%20GDD/Menu.png" alt="Menu" width="400px">
+
+> **PLAY**: empezar juego.
+
+> **EXIT**: salir del juego.
+
 ## REGLAS BÁSICAS ## 
 
 * ### Condiciones de victoria y derrota ### 
@@ -53,10 +59,22 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 > Vista cenital 2D
 
 * ### Controles ### 
-> Movimiento: ASWD, rotación del personaje con el ratón
+> **Movimiento**: 
+
+> > **A**: moverse a la izquierda.
+
+> > **S**: moverse hacia abajo.
+
+> > **W**: moverse hacia arriba.
+
+> > **D**: moverse a la derecha
+
+> > **Movimiento del ratón**: rotación del personaje.
 
 
-> Disparar: Botón izquierdo del ratón
+
+
+> **Disparar**: Botón izquierdo del ratón.
 
 * ### Pausar el juego ###
 
@@ -67,8 +85,13 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
  
 
 ## PERSONAJES ## 
-* ### Personaje principal ### 
+* ### Personaje principal ###
+> <img src="https://github.com/AlbertoGarciaMiguelez/Practica_Videojuego/blob/Codigo_MecanicasPersonaje/Im%C3%A1genes%20GDD/Personaje.png" alt="Pj" width="400px">
+
 >>  Nombre del Personaje: Ha-neul (Juan para los amigos)
+
+
+
 
 >>  Armas: Principalmente botellas
 
@@ -83,10 +106,9 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 > Atacar:
 
 
-## NIVELES ## 
+## NIVEL ## 
 
-
-
+<img src="https://github.com/AlbertoGarciaMiguelez/Practica_Videojuego/blob/Codigo_MecanicasPersonaje/Im%C3%A1genes%20GDD/Nivel.png" alt="Nivel" width="400px">
 
 
 
