@@ -83,9 +83,11 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 
 ## PERSONAJES ## 
 * ### Personaje principal ###
-> <img src="https://github.com/AlbertoGarciaMiguelez/Practica_Videojuego/blob/Codigo_MecanicasPersonaje/Im%C3%A1genes%20GDD/Personaje.png" alt="Pj" width="400px">
-
 >>  Nombre del Personaje: Ha-neul (Juan para los amigos)
+
+>>  <img src="https://github.com/AlbertoGarciaMiguelez/Practica_Videojuego/blob/Codigo_MecanicasPersonaje/Im%C3%A1genes%20GDD/Personaje.png" alt="Pj" width="400px">
+
+
 
 
 
