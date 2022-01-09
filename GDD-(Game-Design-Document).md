@@ -90,17 +90,17 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 
 
 
->>  Armas: Principalmente botellas
+>>  Armas: Principalmente botellas.
 
 
 
 * ### Enemigos ### 
-> Los enemigos son débiles cuando suena la música.
+> Los enemigos son débiles cuando suena la música. Si el enemigo te toca pierdes.
 
 ## SISTEMA DE COMBATE ## 
 
 * ### Mecánicas básicas de combate ### 
-> Atacar: el daño realizado por el personaje...
+> Atacar: el personaje lanza una bala y mata al enemigo.
 
 
 ## NIVEL ## 
