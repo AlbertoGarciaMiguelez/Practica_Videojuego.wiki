@@ -80,6 +80,8 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 * ### Teletransporte ### 
 > El nivel tendrá dos puntos de teletransporte en los baños (influencia de Pac-Man).
 
+> <img src="https://github.com/AlbertoGarciaMiguelez/Practica_Videojuego/blob/main/Imagenes%20GDD/Ba%C3%B1o.JPG" alt="Baño" width="400px">
+
 > Se implementará en próximas versiones.
  
 
@@ -90,16 +92,17 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 >>  <img src="https://github.com/AlbertoGarciaMiguelez/Practica_Videojuego/blob/Codigo_MecanicasPersonaje/Im%C3%A1genes%20GDD/Personaje.png" alt="Pj" width="400px">
 
 
-
-
-
-
 >>  Armas: Principalmente botellas.
+
+>>  <img src="https://github.com/AlbertoGarciaMiguelez/Practica_Videojuego/blob/main/Imagenes%20GDD/Bala.JPG" alt="Bala" width="400px">
+
 
 
 
 * ### Enemigos ### 
 > Los enemigos son débiles cuando suena la música. Si el enemigo te toca pierdes.
+>>  <img src="https://github.com/AlbertoGarciaMiguelez/Practica_Videojuego/blob/main/Imagenes%20GDD/Enemigo.JPG" alt="Enemigo" width="400px">
+
 
 ## SISTEMA DE COMBATE ## 
 
