@@ -80,7 +80,7 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 * ### Teletransporte ### 
 > El nivel tendrá dos puntos de teletransporte en los baños (influencia de Pac-Man).
 
-> Sse implementará en próximas versiones.
+> Se implementará en próximas versiones.
  
 
 ## PERSONAJES ## 
