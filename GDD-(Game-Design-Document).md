@@ -100,7 +100,7 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 ## SISTEMA DE COMBATE ## 
 
 * ### Mecánicas básicas de combate ### 
-> Atacar:
+> Atacar: el daño realizado por el personaje...
 
 
 ## NIVEL ## 
