@@ -76,9 +76,6 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 
 > **Disparar**: Botón izquierdo del ratón.
 
-* ### Pausar el juego ###
-
-* ### Puntuación ### 
 
 * ### Teletransporte ### 
 > El nivel tendrá dos puntos de teletransporte en los baños (influencia de Pac-Man).
