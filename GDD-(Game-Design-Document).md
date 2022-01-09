@@ -42,7 +42,7 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 ## INTERFACES ##
 * ### Menú ### 
 
-> <img src="https://github.com/AlbertoGarciaMiguelez/Practica_Videojuego/blob/Codigo_MecanicasPersonaje/Im%C3%A1genes%20GDD/Menu.png" alt="Menu" width="400px">
+> <img src="https://github.com/AlbertoGarciaMiguelez/Practica_Videojuego/blob/main/Im%C3%A1genes%20GDD/Menu.png" alt="Menu" width="400px">
 
 > **PLAY**: empezar juego.
 
@@ -86,7 +86,7 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 
 ## PERSONAJES ## 
 * ### Personaje principal ###
-> <img src="https://github.com/AlbertoGarciaMiguelez/Practica_Videojuego/blob/Codigo_MecanicasPersonaje/Im%C3%A1genes%20GDD/Personaje.png" alt="Pj" width="400px">
+> <img src="https://github.com/AlbertoGarciaMiguelez/Practica_Videojuego/blob/main/Im%C3%A1genes%20GDD/Personaje.png" alt="Pj" width="400px">
 
 >>  Nombre del Personaje: Ha-neul (Juan para los amigos)
 
@@ -108,7 +108,7 @@ My First Party es un videojuego shooter, survival en el que controlaremos a un j
 
 ## NIVEL ## 
 
-<img src="https://github.com/AlbertoGarciaMiguelez/Practica_Videojuego/blob/Codigo_MecanicasPersonaje/Im%C3%A1genes%20GDD/Nivel.png" alt="Nivel" width="400px">
+<img src="https://github.com/AlbertoGarciaMiguelez/Practica_Videojuego/blob/main/Im%C3%A1genes%20GDD/Nivel.png" alt="Nivel" width="400px">
 
 
 
